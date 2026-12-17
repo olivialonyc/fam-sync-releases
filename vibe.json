@@ -1,0 +1,23 @@
+{
+  "name": "Fam Sync",
+  "slug": "fam-sync",
+  "packageName": "com.tinkercraft.famsync",
+  "version": "1.0.0",
+  "category": "lifestyle",
+  "price": "0.00",
+  "icon": "📅",
+  "iconImage": "icon.png",
+  "description": "Coordinate family events, RSVPs, Outlook/iCal/iOS/Android calendar sync, event voting, and shared chores in real time. Full standalone native Android & iOS app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "fam-sync.apk",
+  "ownerEmailSha256": "d260a27a61f2ae583b08298bd26d154d4514209e78585a48dd5b1eff8a7c5eee",
+  "networkAllow": ["https://tinkercraft.xyz"],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ]
+}
